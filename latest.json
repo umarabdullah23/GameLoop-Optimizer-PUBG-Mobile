@@ -1,7 +1,7 @@
 {
-  "version": "0.4.71",
-  "released_at": "2026-08-24T08:16:05Z",
+  "version": "0.4.101",
+  "released_at": "2026-12-28T19:29:41Z",
   "asset_name": "GameLoopOptimizerClient.exe",
-  "sha256": "c6417360ae5028232acea920176195a07cb76b422048d5bb18a8bd9884b3578e",
-  "notes": "v0.4.71\n• Added a \"Protect Microsoft Edge\" option so MAX process reduction no longer force-closes your browser by default.\n• Fixed tweaks silently failing when the app isn't running as Administrator."
+  "sha256": "13dad2c79f22623f017f4ace8abab4aa4dacf48b68734500419833b58af6c61b",
+  "notes": "Stability and reliability improvements."
 }
