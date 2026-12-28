@@ -1,7 +1,7 @@
 {
-  "version": "0.4.102",
-  "released_at": "2026-12-28T19:39:28Z",
+  "version": "0.4.103",
+  "released_at": "2026-12-28T22:18:52Z",
   "asset_name": "GameLoopOptimizerClient.exe",
-  "sha256": "f14b57bb2aeb2c36dab1b50137e9388d5c560b134b86ad92e7b75dc7c28e89c4",
-  "notes": "Stability and reliability improvements."
+  "sha256": "8c8d370d5df03369fe3de8fc21c422a277f160cd42997784a48ba63962d02b50",
+  "notes": "Smoother DirectX mode for GameLoop 7 (beta): fewer freezes, a shader cache and two picture options."
 }
