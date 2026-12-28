@@ -1,7 +1,7 @@
 {
-  "version": "0.4.101",
-  "released_at": "2026-12-28T19:29:41Z",
+  "version": "0.4.102",
+  "released_at": "2026-12-28T19:39:28Z",
   "asset_name": "GameLoopOptimizerClient.exe",
-  "sha256": "13dad2c79f22623f017f4ace8abab4aa4dacf48b68734500419833b58af6c61b",
+  "sha256": "f14b57bb2aeb2c36dab1b50137e9388d5c560b134b86ad92e7b75dc7c28e89c4",
   "notes": "Stability and reliability improvements."
 }
