@@ -1,7 +1,7 @@
 {
-  "version": "0.4.106",
-  "released_at": "2026-12-31T08:15:41Z",
+  "version": "0.4.107",
+  "released_at": "2026-12-31T09:06:10Z",
   "asset_name": "GameLoopOptimizerClient.exe",
-  "sha256": "102fcacadbfd858514764ac2cf3f827116985e6133dfa8bf2d1035fc6a530d45",
-  "notes": "• DirectX: a new DX Low Latency switch. On (the default) gives the least mouse delay. Turn it off if the game stutters.\n• DirectX: Low Latency, V-Sync and the shader cache are now together in one box. It shows only when DirectX is selected."
+  "sha256": "f02eabdda5eab30ca65e02232191b81c31be22dc8de3a12f71cd8ec98c7e145c",
+  "notes": "• New GameLoop: Legacy DirectX switch. Turn it on to use the DirectX from v0.4.104. It is off by default.\n• Low Latency, V-Sync and Legacy DirectX now sit in one line."
 }
