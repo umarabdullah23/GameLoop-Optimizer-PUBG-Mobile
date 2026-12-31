@@ -1,7 +1,7 @@
 {
-  "version": "0.4.105",
-  "released_at": "2026-12-31T06:59:03Z",
+  "version": "0.4.106",
+  "released_at": "2026-12-31T08:15:41Z",
   "asset_name": "GameLoopOptimizerClient.exe",
-  "sha256": "4d33604f8631b2e52bd9fbf7e02bef3ea65c34fb243c5f0a009984bdd36f2e12",
-  "notes": "• DirectX: V-Sync is now off by default, so slower screens (60/75 Hz) no longer hold the game back. A new PRO switch turns it on.\n• DirectX: textures load faster and new effects block the game less."
+  "sha256": "102fcacadbfd858514764ac2cf3f827116985e6133dfa8bf2d1035fc6a530d45",
+  "notes": "• DirectX: a new DX Low Latency switch. On (the default) gives the least mouse delay. Turn it off if the game stutters.\n• DirectX: Low Latency, V-Sync and the shader cache are now together in one box. It shows only when DirectX is selected."
 }
