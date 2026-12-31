@@ -1,7 +1,7 @@
 {
-  "version": "0.4.103",
-  "released_at": "2026-12-28T22:18:52Z",
+  "version": "0.4.104",
+  "released_at": "2026-12-31T05:51:25Z",
   "asset_name": "GameLoopOptimizerClient.exe",
-  "sha256": "8c8d370d5df03369fe3de8fc21c422a277f160cd42997784a48ba63962d02b50",
-  "notes": "Smoother DirectX mode for GameLoop 7 (beta): fewer freezes, a shader cache and two picture options."
+  "sha256": "b2d045041458df3b6219fad2c9c9c13b830133c1aae3754231f7dcb1ec93fdf9",
+  "notes": "• DirectX is now in the Renderer list: DirectX HDR or DirectX Lite. Beta, now needs PRO.\n• DirectX and your key layout come back after GameLoop updates itself.\n• The app remembers your last renderer.\n• The shader cache has its own card with a Clear button.\n• The Save File Editor shows where to change Shadows in PUBG."
 }

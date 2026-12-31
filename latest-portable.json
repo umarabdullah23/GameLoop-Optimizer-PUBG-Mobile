@@ -1,10 +1,10 @@
 {
-  "version": "0.4.103",
-  "url": "https://github.com/umarabdullah23/GameLoop-Optimizer-PUBG-Mobile/releases/download/v0.4.103/GameLoopOptimizerClient.exe",
+  "version": "0.4.104",
+  "url": "https://github.com/umarabdullah23/GameLoop-Optimizer-PUBG-Mobile/releases/download/v0.4.104/GameLoopOptimizerClient.exe",
   "urls": [
-    "https://pub-a0e78a7a960d4939b6f9c3f14ff686eb.r2.dev/v0.4.103/GameLoopOptimizerClient.exe",
-    "https://github.com/umarabdullah23/GameLoop-Optimizer-PUBG-Mobile/releases/download/v0.4.103/GameLoopOptimizerClient.exe"
+    "https://pub-a0e78a7a960d4939b6f9c3f14ff686eb.r2.dev/v0.4.104/GameLoopOptimizerClient.exe",
+    "https://github.com/umarabdullah23/GameLoop-Optimizer-PUBG-Mobile/releases/download/v0.4.104/GameLoopOptimizerClient.exe"
   ],
-  "sha512": "3I7eBCt7hg5pyksTm94kAKjB3Czvs046let7g54tUMeYabBVzzdO61N57cedgugom95QvLLsU/2ALhRnZsPx9A==",
-  "notes": "v0.4.103\n• Smoother DirectX mode for GameLoop 7 (beta): fewer freezes, a shader cache and two picture options."
+  "sha512": "spkgN7U7/B6GXRYieTKrFB9Z7ub/p7v2gQcro8Y9YvHH+o93QLxi91t7dnbUBHE2tlBheyMxwJawOvytSlZkpg==",
+  "notes": "v0.4.104\n• DirectX is now in the Renderer list: DirectX HDR or DirectX Lite. Beta, now needs PRO.\n• DirectX and your key layout come back after GameLoop updates itself.\n• The app remembers your last renderer.\n• The shader cache has its own card with a Clear button.\n• The Save File Editor shows where to change Shadows in PUBG."
 }
