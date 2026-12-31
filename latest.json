@@ -1,7 +1,7 @@
 {
-  "version": "0.4.104",
-  "released_at": "2026-12-31T05:51:25Z",
+  "version": "0.4.105",
+  "released_at": "2026-12-31T06:59:03Z",
   "asset_name": "GameLoopOptimizerClient.exe",
-  "sha256": "b2d045041458df3b6219fad2c9c9c13b830133c1aae3754231f7dcb1ec93fdf9",
-  "notes": "• DirectX is now in the Renderer list: DirectX HDR or DirectX Lite. Beta, now needs PRO.\n• DirectX and your key layout come back after GameLoop updates itself.\n• The app remembers your last renderer.\n• The shader cache has its own card with a Clear button.\n• The Save File Editor shows where to change Shadows in PUBG."
+  "sha256": "4d33604f8631b2e52bd9fbf7e02bef3ea65c34fb243c5f0a009984bdd36f2e12",
+  "notes": "• DirectX: V-Sync is now off by default, so slower screens (60/75 Hz) no longer hold the game back. A new PRO switch turns it on.\n• DirectX: textures load faster and new effects block the game less."
 }
